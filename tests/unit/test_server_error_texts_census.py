@@ -22,6 +22,7 @@ NAMES = {"exc", "e", "error", "err"}
 
 # (file, function, expression) -> why the text is safe.
 SITES: dict[tuple[str, str, str], str] = {
+    ("server.py", "main", "str(exc)"): "prints a local settings error of `serve`, before any API call",
     ("app/version_gate.py", "call_query_version_gated", "f'{exc}{hint}'"): (
         "keeps `entries` and composes the hint around the server text"
     ),

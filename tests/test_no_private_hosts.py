@@ -40,6 +40,7 @@ ROOT = Path(__file__).resolve().parent.parent
 _TREES = ("src", "tests", "docs", "docker", "tools", ".github", "skills")
 _ROOT_FILES = (
     ".editorconfig",
+    "AGENTS.md",
     ".gitignore",
     ".gitleaksignore",
     ".markdownlint-cli2.jsonc",
@@ -72,7 +73,7 @@ _TEXT_SUFFIXES = {
     ".lock",
     ".manifest",
 }
-_TEXT_NAMES = {"CODEOWNERS", ".gitignore"}
+_TEXT_NAMES = {"CODEOWNERS", ".gitignore", "Dockerfile"}
 # Not text, or local files the repository ignores: caches of the tools and an environment file.
 _BINARY_SUFFIXES = {".png", ".db", ".pyc"}
 _BINARY_ASSET_SUFFIXES = _BINARY_SUFFIXES | {".jpg"}

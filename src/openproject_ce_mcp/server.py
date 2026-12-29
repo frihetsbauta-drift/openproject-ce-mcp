@@ -213,7 +213,8 @@ def _build_parser() -> argparse.ArgumentParser:
         ),
         epilog="To change the setup, run 'openproject-ce-mcp configure'; 'openproject-ce-mcp configure --help' lists its options.",
     )
-    serve = sub.add_parser("serve", help="Host /mcp over Streamable HTTP (requires OPENPROJECT_MCP_HTTP_TOKEN).")
+    serve_help = "Host /mcp over Streamable HTTP (requires OPENPROJECT_MCP_HTTP_TOKEN)."
+    serve = sub.add_parser("serve", help=serve_help, description=serve_help)
     serve.add_argument("--host", default="127.0.0.1", help="Bind address (default: 127.0.0.1).")
     serve.add_argument("--port", type=int, default=8000, help="Bind port (default: 8000).")
     serve.add_argument(
