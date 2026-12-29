@@ -3,6 +3,8 @@
 FROM python:3.12-slim
 
 ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1
+# Opt-in upstream tools, among them list_project_budgets.
+ENV OPENPROJECT_ENABLE_EXTENDED_READ=true
 WORKDIR /app
 
 COPY pyproject.toml README.md LICENSE ./
