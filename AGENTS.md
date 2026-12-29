@@ -59,7 +59,7 @@ data directory are in the private repository
 
 | Service | Image |
 | --- | --- |
-| `openproject-web-v17`, `-worker-v17`, `-cron-v17`, `-seeder-v17` | `openproject/openproject:17.9.5-slim-bim` |
+| `openproject-web-v17`, `-worker-v17`, `-cron-v17`, `-seeder-v17` | `openproject/openproject:17.9.12-slim-bim` |
 | `openproject-mcp-v17` | `openproject-ce-mcp:http-hosting`, built locally, `pull_policy: never` |
 | `openproject-db-v17` | `postgres:17` |
 | `openproject-cache-v17` | `memcached:1.6-alpine` |
